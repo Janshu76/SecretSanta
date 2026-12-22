@@ -8,7 +8,7 @@ import { Pause, Play } from "lucide-react";
 const AUDIO_SRC = "/audio/bg-song.mp3";
 const DEFAULT_PLAYBACK_RATE = 0.75; // <-- EDIT SPEED HERE
 const PRESERVE_PITCH = true;
-const DEFAULT_VOLUME = 0.25; // <-- EDIT VOLUME HERE (0.0 to 1.0)
+const DEFAULT_VOLUME = 0.35; // <-- EDIT VOLUME HERE (0.0 to 1.0)
 
 function applyPlaybackSettings(audio: HTMLAudioElement): void {
   const extended = audio as HTMLAudioElement & {
